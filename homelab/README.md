@@ -32,6 +32,7 @@ The image and release are published with the workflow's repository token.
 - Claude/Codex 429 recovery consults fresh, bounded, account-specific subscription
   quotas and preserves exact reset deadlines. Unknown readings retain ordinary
   backoff. Model-scoped windows and Codex review/Spark pools remain separate.
+  Upstream's out-of-band Codex reset probe also checks those shared family locks.
 - Next, native dependency builds and regression runners use at most four workers
   and run at low priority.
 
